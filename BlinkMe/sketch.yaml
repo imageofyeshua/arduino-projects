@@ -1,0 +1,9 @@
+# sketch.yaml
+profiles:
+  uno:
+    fqbn: arduino:avr:uno
+    platforms:
+      - platform: arduino:avr (1.8.6)
+    port: /dev/ttyACM0
+
+default_profile: uno
